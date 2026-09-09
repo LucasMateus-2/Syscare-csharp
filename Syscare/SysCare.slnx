@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SysCare.API/SysCare.API.csproj" />
+  <Project Path="SysCare.Application/SysCare.Application.csproj" />
+  <Project Path="SysCare.Domain/SysCare.Domain.csproj" />
+  <Project Path="SysCare.Infrastructure/SysCare.Infrastructure.csproj" />
+</Solution>

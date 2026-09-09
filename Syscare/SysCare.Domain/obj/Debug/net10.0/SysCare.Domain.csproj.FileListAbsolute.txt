@@ -1,0 +1,12 @@
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/bin/Debug/net10.0/SysCare.Domain.deps.json
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/bin/Debug/net10.0/SysCare.Domain.dll
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/bin/Debug/net10.0/SysCare.Domain.pdb
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/SysCare.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/SysCare.Domain.AssemblyInfoInputs.cache
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/SysCare.Domain.AssemblyInfo.cs
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/SysCare.Domain.csproj.CoreCompileInputs.cache
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/SysCare.Domain.sourcelink.json
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/SysCare.Domain.dll
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/refint/SysCare.Domain.dll
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/SysCare.Domain.pdb
+/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Domain/obj/Debug/net10.0/ref/SysCare.Domain.dll

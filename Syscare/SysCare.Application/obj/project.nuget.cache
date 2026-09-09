@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "bGqN2ms0Z9I=",
+  "success": true,
+  "projectFilePath": "/home/lrossi/projects/C#-projects/Syscare-csharp/Syscare/SysCare.Application/SysCare.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/lrossi/.nuget/packages/bcrypt.net-next/4.2.0/bcrypt.net-next.4.2.0.nupkg.sha512",
+    "/home/lrossi/.nuget/packages/fluentvalidation/12.1.1/fluentvalidation.12.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="Syscare.API/Syscare.API.csproj" />
-  <Project Path="syscare.Tests/syscare.Tests.csproj" />
-</Solution>
